@@ -18,7 +18,7 @@ Updated 2026-11-08 (chain session 15, later). Status: in progress, **1.1.0 relea
 
 ## Decisions made
 
-- Demo links markdavidrogers.com, set in one config value so it can switch later (maybe Jennifer's game). Names: repo `m4bwav/universe-generator-ts`, npm `universe-generator` (askwright set `ask/ugts-decisions-1`, closed).
+- Demo links markdavidrogers.com, set in one config value so it can switch later (maybe another game). Names: repo `m4bwav/universe-generator-ts`, npm `universe-generator` (askwright set `ask/ugts-decisions-1`, closed).
 
 ## Grants
 
